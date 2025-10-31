@@ -3,7 +3,7 @@
 # ============================================
 
 # Core Web3 Libraries
-web3>=6.0.0,<7.0.0
+web3>=6.0.0,<8.0.0
 eth-account>=0.10.0
 eth-utils>=2.3.0
 eth-typing>=3.5.0
@@ -93,7 +93,7 @@ prometheus-client>=0.19.0
 # Version Constraints Explanation
 # ============================================
 #
-# web3>=6.0.0,<7.0.0
+# web3>=6.0.0,<8.0.0
 #   - Latest stable web3.py with full EVM support
 #   - Compatible with Moonbeam/Ethereum
 #
