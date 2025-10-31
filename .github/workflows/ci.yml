@@ -115,7 +115,7 @@ jobs:
         run: npm audit --audit-level=moderate || true
 
       - name: Run Slither (Solidity)
-        uses: crytic/slither-action@v0.3.0
+        uses: crytic/slither-action@v0.4.1
         continue-on-error: true
         with:
           target: "contracts/"
