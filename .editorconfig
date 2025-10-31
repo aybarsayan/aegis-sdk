@@ -1,0 +1,122 @@
+# ============================================
+# EditorConfig for Aegis SDK
+# ============================================
+# EditorConfig helps maintain consistent coding styles
+# across different editors and IDEs
+# https://editorconfig.org
+
+root = true
+
+# ============================================
+# Default Settings (All Files)
+# ============================================
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+max_line_length = 100
+
+# ============================================
+# TypeScript / JavaScript Files
+# ============================================
+[*.{ts,tsx,js,jsx}]
+indent_style = space
+indent_size = 2
+quote_type = single
+
+# ============================================
+# JSON Files
+# ============================================
+[*.json]
+indent_style = space
+indent_size = 2
+
+# ============================================
+# YAML Files
+# ============================================
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# ============================================
+# Markdown Files
+# ============================================
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = off
+
+# ============================================
+# Python Files
+# ============================================
+[*.py]
+indent_style = space
+indent_size = 4
+max_line_length = 100
+
+# ============================================
+# Solidity Files
+# ============================================
+[*.sol]
+indent_style = space
+indent_size = 4
+
+# ============================================
+# C# Files (Unity)
+# ============================================
+[*.cs]
+indent_style = space
+indent_size = 4
+charset = utf-8-bom
+
+# ============================================
+# C++ Files (Unreal)
+# ============================================
+[*.{cpp,h,hpp}]
+indent_style = tab
+indent_size = 4
+
+# ============================================
+# XML Files (Unity meta files)
+# ============================================
+[*.{xml,config,props,targets,nuspec,resx,ruleset}]
+indent_style = space
+indent_size = 2
+
+# ============================================
+# Shell Scripts
+# ============================================
+[*.{sh,bash}]
+indent_style = space
+indent_size = 2
+
+# ============================================
+# Config Files
+# ============================================
+[*.{toml,ini}]
+indent_style = space
+indent_size = 2
+
+# ============================================
+# Makefile
+# ============================================
+[Makefile]
+indent_style = tab
+
+# ============================================
+# Package Files
+# ============================================
+[package.json]
+indent_style = space
+indent_size = 2
+
+[package-lock.json]
+indent_style = space
+indent_size = 2
+
+# ============================================
+# Documentation
+# ============================================
+[*.{rst,txt}]
+indent_style = space
+indent_size = 3

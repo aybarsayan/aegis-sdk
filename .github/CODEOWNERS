@@ -1,0 +1,50 @@
+# CODEOWNERS for Aegis SDK
+# These owners will be the default owners for everything in the repo
+# They will be requested for review when someone opens a pull request
+
+# Global owners
+* @aegis-sdk/core-team
+
+# TypeScript SDK
+/src/ @aegis-sdk/typescript-team
+/test/ @aegis-sdk/typescript-team
+*.ts @aegis-sdk/typescript-team
+
+# Python SDK
+/python-sdk/ @aegis-sdk/python-team
+*.py @aegis-sdk/python-team
+
+# Smart Contracts
+/contracts/ @aegis-sdk/solidity-team
+*.sol @aegis-sdk/solidity-team
+/scripts/deploy.ts @aegis-sdk/solidity-team
+
+# Unity SDK
+/unity-sdk/ @aegis-sdk/unity-team
+*.cs @aegis-sdk/unity-team
+*.asmdef @aegis-sdk/unity-team
+
+# Unreal SDK
+/unreal-sdk/ @aegis-sdk/unreal-team
+*.cpp @aegis-sdk/unreal-team
+*.h @aegis-sdk/unreal-team
+*.Build.cs @aegis-sdk/unreal-team
+
+# Documentation
+*.md @aegis-sdk/docs-team
+/docs/ @aegis-sdk/docs-team
+
+# Configuration files
+package.json @aegis-sdk/devops-team
+hardhat.config.ts @aegis-sdk/devops-team
+.github/ @aegis-sdk/devops-team
+.vscode/ @aegis-sdk/devops-team
+
+# Security-sensitive files
+SECURITY.md @aegis-sdk/security-team
+.env.example @aegis-sdk/security-team
+
+# Examples
+/examples/ @aegis-sdk/docs-team
+/python-sdk/examples/ @aegis-sdk/python-team
+/unity-sdk/Samples~/ @aegis-sdk/unity-team

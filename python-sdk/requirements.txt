@@ -1,0 +1,167 @@
+# ============================================
+# Aegis SDK - Python Dependencies
+# ============================================
+
+# Core Web3 Libraries
+web3>=6.0.0,<7.0.0
+eth-account>=0.10.0
+eth-utils>=2.3.0
+eth-typing>=3.5.0
+
+# AI Provider SDKs
+openai>=1.3.0
+anthropic>=0.7.0
+google-generativeai>=0.3.0
+
+# HTTP Requests
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Data Processing
+pandas>=2.1.0
+numpy>=1.24.0
+
+# JSON & Data Handling
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+
+# Cryptography & Security
+cryptography>=41.0.0
+pycryptodome>=3.19.0
+
+# IPFS Integration
+ipfshttpclient>=0.8.0a2
+
+# Arweave Integration
+arweave-python-client>=1.0.0
+
+# Logging & Monitoring
+python-json-logger>=2.0.0
+colorlog>=6.8.0
+
+# Testing (dev dependencies)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+
+# Code Quality (dev dependencies)
+black>=23.12.0
+flake8>=7.0.0
+mypy>=1.7.0
+pylint>=3.0.0
+isort>=5.13.0
+
+# Type Stubs
+types-requests>=2.31.0
+types-aiohttp>=3.9.0
+
+# Documentation
+sphinx>=7.2.0
+sphinx-rtd-theme>=2.0.0
+myst-parser>=2.0.0
+
+# Build Tools
+setuptools>=69.0.0
+wheel>=0.42.0
+twine>=4.0.0
+
+# Development Utilities
+ipython>=8.18.0
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Performance
+cachetools>=5.3.0
+redis>=5.0.0  # Optional: for distributed caching
+
+# Database (Optional - for analytics storage)
+pymongo>=4.6.0  # MongoDB
+psycopg2-binary>=2.9.0  # PostgreSQL
+sqlalchemy>=2.0.0  # SQL ORM
+
+# API Framework (Optional - for building API servers)
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic-settings>=2.1.0
+
+# Monitoring (Optional)
+sentry-sdk>=1.40.0
+prometheus-client>=0.19.0
+
+# ============================================
+# Version Constraints Explanation
+# ============================================
+#
+# web3>=6.0.0,<7.0.0
+#   - Latest stable web3.py with full EVM support
+#   - Compatible with Moonbeam/Ethereum
+#
+# openai>=1.3.0
+#   - New OpenAI SDK with streaming support
+#   - GPT-4 Turbo compatibility
+#
+# anthropic>=0.7.0
+#   - Claude 3 family support
+#   - Streaming responses
+#
+# google-generativeai>=0.3.0
+#   - Gemini Pro and Ultra models
+#   - Vision capabilities
+#
+# pydantic>=2.5.0
+#   - Fast data validation
+#   - Type safety
+#
+# ============================================
+# Installation Instructions
+# ============================================
+#
+# Basic Installation:
+#   pip install -r requirements.txt
+#
+# Development Installation:
+#   pip install -e ".[dev]"
+#
+# Production Installation (minimal):
+#   pip install web3 openai anthropic google-generativeai python-dotenv
+#
+# With Optional Dependencies:
+#   pip install -r requirements.txt
+#
+# ============================================
+# Platform-Specific Notes
+# ============================================
+#
+# macOS:
+#   - May need: brew install gmp
+#   - For M1/M2: may need Rosetta for some packages
+#
+# Linux:
+#   - May need: sudo apt-get install python3-dev libssl-dev
+#
+# Windows:
+#   - May need: Microsoft Visual C++ 14.0+
+#   - Recommended: Use WSL2 for best compatibility
+#
+# ============================================
+# Security Notes
+# ============================================
+#
+# 1. Always use virtual environment:
+#    python -m venv venv
+#    source venv/bin/activate  # Linux/Mac
+#    venv\Scripts\activate     # Windows
+#
+# 2. Keep dependencies updated:
+#    pip install --upgrade pip
+#    pip list --outdated
+#
+# 3. Security audit:
+#    pip install safety
+#    safety check
+#
+# 4. Verify package authenticity:
+#    pip install --require-hashes -r requirements.txt
+#
+# ============================================

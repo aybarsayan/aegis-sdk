@@ -1,0 +1,152 @@
+# =====================================
+# Aegis SDK .gitignore
+# =====================================
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+.venv
+
+# TypeScript / JavaScript
+*.tsbuildinfo
+dist/
+out/
+.cache/
+
+# Build outputs
+artifacts/
+cache/
+typechain-types/
+
+# Hardhat
+coverage/
+coverage.json
+.openzeppelin/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Testing
+.nyc_output/
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+cover/
+
+# Unity
+unity-sdk/Library/
+unity-sdk/Temp/
+unity-sdk/Obj/
+unity-sdk/Build/
+unity-sdk/Logs/
+unity-sdk/MemoryCaptures/
+unity-sdk/UserSettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Unreal
+unreal-sdk/Binaries/
+unreal-sdk/DerivedDataCache/
+unreal-sdk/Intermediate/
+unreal-sdk/Saved/
+unreal-sdk/Build/
+*.opensdf
+*.sdf
+*.xcodeproj
+*.xcworkspace
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+
+# Package files
+*.tgz
+*.tar.gz
+*.zip
+*.rar
+
+# Documentation
+docs/_build/
+site/
+
+# Secrets (NEVER commit!)
+*.key
+*.pem
+*.p12
+*credentials*
+*secret*
+*private*
+wallet.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Contract deployment
+deployments/

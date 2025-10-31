@@ -1,0 +1,68 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Validate commit message format
+# Expected format: type(scope): message
+# Examples:
+#   feat(dnft): add evolution mechanics
+#   fix(economy): correct reward calculation
+#   docs(readme): update installation instructions
+
+commit_msg_file=$1
+commit_msg=$(cat "$commit_msg_file")
+
+# Skip merge commits
+if echo "$commit_msg" | grep -qE "^Merge"; then
+  exit 0
+fi
+
+# Skip revert commits
+if echo "$commit_msg" | grep -qE "^Revert"; then
+  exit 0
+fi
+
+# Valid commit types
+valid_types="feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert"
+
+# Check commit message format
+if ! echo "$commit_msg" | grep -qE "^($valid_types)(\(.+\))?: .+"; then
+  echo "❌ Invalid commit message format!"
+  echo ""
+  echo "Expected format: type(scope): message"
+  echo ""
+  echo "Valid types:"
+  echo "  - feat:     A new feature"
+  echo "  - fix:      A bug fix"
+  echo "  - docs:     Documentation only changes"
+  echo "  - style:    Code style changes (formatting, etc.)"
+  echo "  - refactor: Code refactoring"
+  echo "  - perf:     Performance improvements"
+  echo "  - test:     Adding or updating tests"
+  echo "  - build:    Build system changes"
+  echo "  - ci:       CI configuration changes"
+  echo "  - chore:    Other changes (dependencies, etc.)"
+  echo "  - revert:   Reverting a previous commit"
+  echo ""
+  echo "Examples:"
+  echo "  feat(dnft): add character evolution system"
+  echo "  fix(economy): correct token reward calculation"
+  echo "  docs(readme): update installation guide"
+  echo ""
+  exit 1
+fi
+
+# Check message length
+msg_length=$(echo "$commit_msg" | head -n 1 | wc -c)
+if [ "$msg_length" -gt 72 ]; then
+  echo "⚠️  Warning: Commit message is longer than 72 characters"
+  echo "   Consider making it more concise"
+fi
+
+# Check for imperative mood (basic check)
+if echo "$commit_msg" | grep -qE "^($valid_types)(\(.+\))?: (added|fixed|changed|updated)"; then
+  echo "⚠️  Warning: Use imperative mood in commit messages"
+  echo "   Good: 'add feature' or 'fix bug'"
+  echo "   Bad:  'added feature' or 'fixed bug'"
+fi
+
+echo "✅ Commit message format valid"

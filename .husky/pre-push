@@ -1,0 +1,47 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "🚀 Running pre-push checks..."
+
+# Get current branch
+current_branch=$(git branch --show-current)
+
+# Prevent direct pushes to main/master
+if [ "$current_branch" = "main" ] || [ "$current_branch" = "master" ]; then
+  echo "⚠️  Warning: You are pushing directly to $current_branch"
+  echo "   Consider using a feature branch and pull request instead"
+  read -p "Continue anyway? (y/N): " -n 1 -r
+  echo
+  if [[ ! $REPLY =~ ^[Yy]$ ]]; then
+    echo "❌ Push cancelled"
+    exit 1
+  fi
+fi
+
+# Run tests before push
+echo "🧪 Running tests..."
+npm test || {
+  echo "❌ Tests failed! Fix issues before pushing."
+  exit 1
+}
+
+# Run build to ensure everything compiles
+echo "🏗️  Building project..."
+npm run build || {
+  echo "❌ Build failed! Fix issues before pushing."
+  exit 1
+}
+
+# Check for uncommitted changes
+if ! git diff-index --quiet HEAD --; then
+  echo "⚠️  Warning: You have uncommitted changes"
+fi
+
+# Check if we're ahead of remote
+commits_ahead=$(git rev-list --count @{u}..HEAD 2>/dev/null || echo "0")
+if [ "$commits_ahead" -gt 10 ]; then
+  echo "⚠️  Warning: You are $commits_ahead commits ahead of remote"
+  echo "   Consider rebasing or syncing more frequently"
+fi
+
+echo "✅ Pre-push checks passed!"

@@ -1,0 +1,63 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Python
+__pycache__
+*.pyc
+.Python
+venv
+env
+.venv
+
+# Build outputs
+dist
+build
+out
+artifacts
+cache
+typechain-types
+
+# Coverage
+coverage
+.nyc_output
+htmlcov
+.coverage
+
+# Unity
+unity-sdk/Library
+unity-sdk/Temp
+unity-sdk/obj
+unity-sdk/Logs
+*.csproj
+*.sln
+*.unityproj
+
+# Unreal
+unreal-sdk/Binaries
+unreal-sdk/Intermediate
+unreal-sdk/Saved
+unreal-sdk/DerivedDataCache
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store
+
+# Docs
+docs/api
+docs/_build
+
+# Contracts
+contracts/artifacts
+
+# Misc
+*.log
+.env
+.env.local
+package-lock.json
+yarn.lock
+pnpm-lock.yaml

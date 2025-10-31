@@ -1,0 +1,42 @@
+{
+  "name": "com.aegis.sdk",
+  "version": "1.0.0",
+  "displayName": "Aegis SDK",
+  "description": "AI-Powered Web3 Game Development SDK for Moonbeam. Build dynamic NFT-based games with AI integration, economic balancing, and player analytics.",
+  "unity": "2021.3",
+  "keywords": [
+    "web3",
+    "blockchain",
+    "moonbeam",
+    "nft",
+    "ai",
+    "gaming",
+    "polkadot",
+    "chainlink"
+  ],
+  "author": {
+    "name": "Aegis SDK Team",
+    "email": "support@aegis-sdk.io",
+    "url": "https://aegis-sdk.io"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Web3 Integration",
+      "description": "Simple example of connecting to Moonbeam and interacting with smart contracts",
+      "path": "Samples~/BasicWeb3"
+    },
+    {
+      "displayName": "Dynamic NFT Character",
+      "description": "Character that evolves based on player actions using AI",
+      "path": "Samples~/DynamicNFT"
+    },
+    {
+      "displayName": "AI-Powered Gameplay",
+      "description": "Generate quests and content using AI providers",
+      "path": "Samples~/AIGameplay"
+    }
+  ]
+}
