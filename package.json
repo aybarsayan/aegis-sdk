@@ -58,7 +58,7 @@
     "@chainlink/contracts": "^0.8.0",
     "@polkadot/api": "^10.11.2",
     "@polkadot/util": "^12.6.2",
-    "@polkadot/util-crypto": "^12.6.2"
+    "@polkadot/util-crypto": "^13.5.7"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
