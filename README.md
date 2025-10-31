@@ -127,5 +127,5 @@ MIT License - see [LICENSE](LICENSE)
 ## Contact
 
 **Developer**: Aybars Ayan
-**Email**: aybarsayan3@gmail.com
+**Email**: aybarsayan@gmail.com
 **GitHub**: [@aybarsayan](https://github.com/aybarsayan)
